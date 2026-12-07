@@ -19,6 +19,7 @@ Pathfinding Playground is an interactive educational web app for students, educa
 | Category                      | Interactive education, graph algorithms, developer tools                                                                                                       |
 | Source and brand assets       | [SVG mark and favicon](../public/route-mark.svg), [browser metadata](../index.html), [social preview](../public/social-preview.png)                            |
 | Real browser captures         | [Desktop](screenshots/desktop.png), [mobile](screenshots/mobile.png), [light theme](screenshots/light.png), [original app](screenshots/baseline.png)           |
+| Suggested featured image      | [Feature banner (1600 × 840 PNG)](../public/feature-banner.png)                                                                                                |
 | Suggested listing title       | Pathfinding Playground                                                                                                                                         |
 | Suggested listing description | See how graph-search algorithms navigate walls, mazes, and weighted terrain in an interactive grid.                                                            |
 | Suggested action              | Open Playground                                                                                                                                                |

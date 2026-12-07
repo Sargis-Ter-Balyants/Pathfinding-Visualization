@@ -4,7 +4,7 @@ Build a map and watch how graph-search algorithms find a route. Pathfinding Play
 
 ![Pathfinding Playground on desktop after an A* search](docs/screenshots/desktop.png)
 
-[Mobile screenshot](docs/screenshots/mobile.png) · [Light theme](docs/screenshots/light.png) · [Delivery and verification report](docs/DELIVERY.md)
+[Feature banner](public/feature-banner.png) · [Mobile screenshot](docs/screenshots/mobile.png) · [Light theme](docs/screenshots/light.png) · [Delivery and verification report](docs/DELIVERY.md)
 
 ## Use the playground
 
