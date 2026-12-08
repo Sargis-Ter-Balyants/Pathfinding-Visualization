@@ -13,7 +13,7 @@ import {
   X,
   Zap,
 } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { clearWalls, editGrid, type Tool } from '../engine/editor.ts'
 import { makeGrid, TERRAIN, type Grid, type Movement } from '../engine/grid.ts'
 import { DEFAULT_SEED, demoGrid, generateMap, type MapPreset } from '../engine/maps.ts'
@@ -143,6 +143,16 @@ export function App() {
     return () => window.removeEventListener('keydown', globalKey)
   }, [playPause, run, running])
 
+  function confirmBack(event: MouseEvent<HTMLAnchorElement>) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    if (
+      (gridRef.current.revision !== 0 || playback.active) &&
+      !window.confirm('Your current pathfinding work will be lost. Return to AllMighties?')
+    ) {
+      event.preventDefault()
+    }
+  }
+
   return (
     <div className="application">
       <a className="skip-link" href="#visualization">
@@ -157,6 +167,13 @@ export function App() {
             </span>
           </a>
           <nav aria-label="App links">
+            <a
+              className="allmighties-back"
+              href="https://www.allmighties.com/"
+              aria-label="Back to AllMighties"
+              title="Back to AllMighties"
+              onClick={confirmBack}
+            ></a>
             <a
               className="nav-link"
               href={REPO}
